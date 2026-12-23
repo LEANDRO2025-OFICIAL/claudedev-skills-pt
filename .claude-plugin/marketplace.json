@@ -1,0 +1,14 @@
+{
+  "name": "claudedev-skills-pt",
+  "description": "Skills em português adaptadas dos artigos do claude.dev. Projeto independente, não oficial.",
+  "owner": {
+    "name": "LS AGI Brasil"
+  },
+  "plugins": [
+    {
+      "name": "claudedev-pt",
+      "source": "./plugins/claudedev-pt",
+      "description": "Skills em português adaptadas dos artigos do claude.dev. Projeto independente, não oficial."
+    }
+  ]
+}
